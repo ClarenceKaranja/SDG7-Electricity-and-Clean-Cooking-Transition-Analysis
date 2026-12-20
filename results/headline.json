@@ -1,0 +1,16 @@
+{
+  "first": 2000,
+  "last": 2024,
+  "countries": 192,
+  "lit_not_cooking": 38,
+  "africa_power": 55,
+  "africa_cook": 23,
+  "world_power": 92,
+  "world_cook": 75,
+  "kenya_power": 77,
+  "kenya_cook": 32,
+  "uganda_power": 55,
+  "uganda_cook": 2,
+  "africa_power_rise": 29,
+  "africa_cook_rise": 14
+}

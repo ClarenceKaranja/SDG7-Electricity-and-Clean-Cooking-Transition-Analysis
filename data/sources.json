@@ -1,0 +1,21 @@
+[
+  {
+    "code": "EG.ELC.ACCS.ZS",
+    "file": "data/raw/EG.ELC.ACCS.ZS.zip",
+    "url": "https://api.worldbank.org/v2/en/indicator/EG.ELC.ACCS.ZS?downloadformat=csv",
+    "world_bank_last_updated": "2026-12-16",
+    "retrieved": "2026-12-19",
+    "sha256": "274b71d85acdba7ecef0e28ce362d182d5c6dbcbe529acaca43e81ce781de405",
+    "licence": "CC BY 4.0"
+  },
+  {
+    "code": "EG.CFT.ACCS.ZS",
+    "file": "data/raw/EG.CFT.ACCS.ZS.zip",
+    "url": "https://api.worldbank.org/v2/en/indicator/EG.CFT.ACCS.ZS?downloadformat=csv",
+    "world_bank_last_updated": "2026-12-16",
+    "retrieved": "2026-12-19",
+    "sha256": "683043b28b4a49556a120cc7931908fcb8b0034c24db429668d7be1783ff5f6f",
+    "licence": "CC BY 4.0",
+    "licence_note": "The World Bank's source note also mentions CC BY-NC 3.0 IGO for the Tracking SDG 7 report."
+  }
+]
